@@ -2,14 +2,20 @@ import type { Metadata } from "next";
 import { Hind_Siliguri, Noto_Sans_Bengali, Inter, Plus_Jakarta_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
-const hind = Hind_Siliguri({ subsets: ["bengali", "latin"], weight: ["400", "500", "600", "700"], variable: "--font-hind" });
-const noto = Noto_Sans_Bengali({ subsets: ["bengali", "latin"], weight: ["400", "500", "600", "700"], variable: "--font-noto" });
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta" });
-const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
+// Only the two default families are preloaded; alternates load on demand —
+// five preloaded Bengali faces pushed LCP past 4s in Lighthouse.
+const hind = Hind_Siliguri({ subsets: ["bengali", "latin"], weight: ["400", "600"], variable: "--font-hind", display: "swap" });
+const noto = Noto_Sans_Bengali({ subsets: ["bengali", "latin"], weight: ["400", "600"], variable: "--font-noto", display: "swap", preload: false });
+const inter = Inter({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-inter", display: "swap", preload: false });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["600"], variable: "--font-jakarta", display: "swap" });
+const playfair = Playfair_Display({ subsets: ["latin"], weight: ["600"], variable: "--font-playfair", display: "swap", preload: false });
+
+const SITE =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://mainuddin.com.bd");
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mainuddin.com.bd"),
+  metadataBase: new URL(SITE),
   title: {
     default: "ডেমো গ্যালারি — Mohammed Main Uddin",
     template: "%s | ডেমো গ্যালারি",

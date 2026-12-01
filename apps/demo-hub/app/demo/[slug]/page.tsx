@@ -47,13 +47,16 @@ export default async function DemoPage({ params }: { params: Promise<{ slug: str
   if (!demo) notFound();
 
   const c = getCopy(demo);
+  const SITE =
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://mainuddin.com.bd");
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: `${demo.brand} — ${demo.nameBn}`,
     description: c.subtitle,
     inLanguage: "bn-BD",
-    url: `https://mainuddin.com.bd/demo/${demo.slug}`,
+    url: `${SITE}/demo/${demo.slug}`,
     publisher: {
       "@type": "Organization",
       name: "Mohammed Main Uddin",
