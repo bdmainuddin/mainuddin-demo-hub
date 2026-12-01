@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-serif, Georgia, serif;
+}
+
+:root {
+  --demo-primary: #0f766e;
+  --demo-accent: #f59e0b;
+  --demo-surface: #f8fafc;
+  --demo-ink: #0b1220;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  background: #ffffff;
+  color: var(--demo-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.demo-scope {
+  --tw-ring-color: var(--demo-primary);
+}
+
+.demo-scope h1,
+.demo-scope h2,
+.demo-scope h3 {
+  font-family: var(--font-display), var(--font-body), ui-serif, serif;
+  letter-spacing: -0.02em;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.7rem 1.15rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+.btn-primary {
+  background: var(--demo-primary);
+  color: #fff;
+}
+.btn-accent {
+  background: var(--demo-accent);
+  color: #10161f;
+}
+.btn-outline {
+  border: 1px solid color-mix(in srgb, var(--demo-ink) 18%, transparent);
+  color: var(--demo-ink);
+}
+.card {
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--demo-ink) 10%, transparent);
+  background: #fff;
+}
+.muted {
+  color: color-mix(in srgb, var(--demo-ink) 62%, transparent);
+}
+.tint {
+  background: color-mix(in srgb, var(--demo-primary) 7%, #fff);
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  background: color-mix(in srgb, var(--demo-primary) 12%, #fff);
+  color: color-mix(in srgb, var(--demo-primary) 88%, #000);
+}
+.field {
+  width: 100%;
+  border-radius: 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--demo-ink) 16%, transparent);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.95rem;
+  background: #fff;
+}
+.field:focus {
+  outline: 2px solid color-mix(in srgb, var(--demo-primary) 55%, transparent);
+  outline-offset: 1px;
+}

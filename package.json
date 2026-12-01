@@ -1,0 +1,14 @@
+{
+  "name": "mainuddin-demo-factory",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@12.15.0",
+  "scripts": {
+    "dev": "pnpm --filter demo-hub dev",
+    "build": "pnpm --filter demo-hub build",
+    "typecheck": "pnpm --filter demo-hub typecheck",
+    "images": "pnpm --filter demo-hub images",
+    "validate:images": "pnpm --filter demo-hub validate:images",
+    "qa": "pnpm typecheck && pnpm validate:images && pnpm build"
+  }
+}

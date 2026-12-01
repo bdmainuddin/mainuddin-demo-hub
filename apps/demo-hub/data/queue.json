@@ -1,0 +1,3118 @@
+{
+  "generatedAt": "2026-12-01T14:13:55.494Z",
+  "total": 100,
+  "rules": {
+    "maxPerDay": 10,
+    "minPerDay": 5,
+    "tierOrder": "1 → 2 → 3",
+    "indexTiers": [
+      1
+    ],
+    "noindexTiers": [
+      2,
+      3
+    ]
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "slug": "boutique-fashion",
+      "nameBn": "ফ্যাশন বুটিক",
+      "nameEn": "Fashion Boutique",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 1,
+      "brand": "তাঁতের ছোঁয়া",
+      "city": "ঢাকা",
+      "keywords": "saree boutique shop woman fashion",
+      "theme": {
+        "id": "teal-amber",
+        "primary": "#0f766e",
+        "accent": "#f59e0b",
+        "surface": "#f7faf9",
+        "ink": "#0b1220",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/boutique-fashion"
+    },
+    {
+      "id": 2,
+      "slug": "cosmetics-skincare",
+      "nameBn": "কসমেটিকস ও স্কিনকেয়ার",
+      "nameEn": "Cosmetics & Skincare",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 2,
+      "brand": "গ্লো ল্যাব",
+      "city": "ঢাকা",
+      "keywords": "cosmetics skincare products flatlay",
+      "theme": {
+        "id": "indigo-rose",
+        "primary": "#4338ca",
+        "accent": "#f43f5e",
+        "surface": "#f6f7fb",
+        "ink": "#111329",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/cosmetics-skincare"
+    },
+    {
+      "id": 3,
+      "slug": "baby-mother-care",
+      "nameBn": "বেবি ও মাদার কেয়ার",
+      "nameEn": "Baby & Mother Care",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 2,
+      "brand": "নরম ছোঁয়া",
+      "city": "সিলেট",
+      "keywords": "baby products mother care nursery",
+      "theme": {
+        "id": "emerald-lime",
+        "primary": "#047857",
+        "accent": "#84cc16",
+        "surface": "#f6faf7",
+        "ink": "#0c1a14",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/baby-mother-care"
+    },
+    {
+      "id": 4,
+      "slug": "home-kitchenware",
+      "nameBn": "হোম ও কিচেনওয়্যার",
+      "nameEn": "Home & Kitchenware",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 3,
+      "brand": "ঘরের যত্ন",
+      "city": "চট্টগ্রাম",
+      "keywords": "kitchen utensils cookware modern",
+      "theme": {
+        "id": "slate-orange",
+        "primary": "#334155",
+        "accent": "#fb923c",
+        "surface": "#f8fafc",
+        "ink": "#0f172a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/home-kitchenware"
+    },
+    {
+      "id": 5,
+      "slug": "electronics-gadgets",
+      "nameBn": "ইলেকট্রনিকস গ্যাজেট",
+      "nameEn": "Electronics & Gadgets",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 2,
+      "brand": "ভোল্ট হাউস",
+      "city": "ঢাকা",
+      "keywords": "electronics gadgets headphones tech",
+      "theme": {
+        "id": "maroon-gold",
+        "primary": "#7f1d1d",
+        "accent": "#eab308",
+        "surface": "#fbf7f4",
+        "ink": "#231414",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/electronics-gadgets"
+    },
+    {
+      "id": 6,
+      "slug": "organic-health-food",
+      "nameBn": "অর্গানিক ও হেলথ ফুড",
+      "nameEn": "Organic & Health Food",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 2,
+      "brand": "মাটির ইশকুল",
+      "city": "রাজশাহী",
+      "keywords": "organic vegetables honey healthy food",
+      "theme": {
+        "id": "navy-cyan",
+        "primary": "#1e3a8a",
+        "accent": "#22d3ee",
+        "surface": "#f5f8ff",
+        "ink": "#0b1633",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/organic-health-food"
+    },
+    {
+      "id": 7,
+      "slug": "books-stationery",
+      "nameBn": "বই ও স্টেশনারি",
+      "nameEn": "Books & Stationery",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 3,
+      "brand": "পাতার ঘর",
+      "city": "ঢাকা",
+      "keywords": "books stationery study desk",
+      "theme": {
+        "id": "plum-pink",
+        "primary": "#86198f",
+        "accent": "#f472b6",
+        "surface": "#fdf7fd",
+        "ink": "#1f0f24",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/books-stationery"
+    },
+    {
+      "id": 8,
+      "slug": "jewelry-gift",
+      "nameBn": "জুয়েলারি ও গিফট",
+      "nameEn": "Jewelry & Gift",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 3,
+      "brand": "সোনালি স্মৃতি",
+      "city": "ঢাকা",
+      "keywords": "gold jewelry gift box elegant",
+      "theme": {
+        "id": "forest-copper",
+        "primary": "#166534",
+        "accent": "#d97706",
+        "surface": "#f7faf6",
+        "ink": "#0f1b12",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/jewelry-gift"
+    },
+    {
+      "id": 9,
+      "slug": "sports-fitness-gear",
+      "nameBn": "স্পোর্টস ও ফিটনেস গিয়ার",
+      "nameEn": "Sports & Fitness Gear",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 3,
+      "brand": "ফিটরুট",
+      "city": "সিলেট",
+      "keywords": "fitness gear dumbbell sportswear",
+      "theme": {
+        "id": "charcoal-neon",
+        "primary": "#18181b",
+        "accent": "#a3e635",
+        "surface": "#f7f7f8",
+        "ink": "#101012",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/sports-fitness-gear"
+    },
+    {
+      "id": 10,
+      "slug": "mini-marketplace",
+      "nameBn": "মিনি মাল্টি-ভেন্ডর মার্কেটপ্লেস",
+      "nameEn": "Mini Multi-vendor Marketplace",
+      "archetype": "A1",
+      "category": "ecommerce",
+      "tier": 2,
+      "brand": "হাটবাজার",
+      "city": "ঢাকা",
+      "keywords": "marketplace shopping bags local vendors",
+      "theme": {
+        "id": "sky-coral",
+        "primary": "#0369a1",
+        "accent": "#fb7185",
+        "surface": "#f6fbff",
+        "ink": "#0a1a26",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "cart",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/mini-marketplace"
+    },
+    {
+      "id": 11,
+      "slug": "dental-clinic",
+      "nameBn": "ডেন্টাল ক্লিনিক",
+      "nameEn": "Dental Clinic",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 1,
+      "brand": "স্মাইল কেয়ার",
+      "city": "ঢাকা",
+      "keywords": "modern dental clinic dentist chair",
+      "theme": {
+        "id": "olive-brick",
+        "primary": "#4d7c0f",
+        "accent": "#b91c1c",
+        "surface": "#f9faf5",
+        "ink": "#161a10",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/dental-clinic"
+    },
+    {
+      "id": 12,
+      "slug": "diagnostic-center",
+      "nameBn": "ডায়াগনস্টিক সেন্টার",
+      "nameEn": "Diagnostic Center",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 1,
+      "brand": "নিরোগ ল্যাব",
+      "city": "সিলেট",
+      "keywords": "medical laboratory blood test equipment",
+      "theme": {
+        "id": "violet-teal",
+        "primary": "#6d28d9",
+        "accent": "#14b8a6",
+        "surface": "#f8f6ff",
+        "ink": "#150f2b",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/diagnostic-center"
+    },
+    {
+      "id": 13,
+      "slug": "general-physician",
+      "nameBn": "জেনারেল ফিজিশিয়ান চেম্বার",
+      "nameEn": "General Physician Chamber",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 2,
+      "brand": "ডা. রফিকুল ইসলাম",
+      "city": "হবিগঞ্জ",
+      "keywords": "doctor consultation clinic room",
+      "theme": {
+        "id": "brown-sand",
+        "primary": "#78350f",
+        "accent": "#e7b96a",
+        "surface": "#fdfaf5",
+        "ink": "#241509",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/general-physician"
+    },
+    {
+      "id": 14,
+      "slug": "homeopathy-clinic",
+      "nameBn": "হোমিওপ্যাথি ক্লিনিক",
+      "nameEn": "Homeopathy Clinic",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 2,
+      "brand": "প্রকৃতি হোমিও",
+      "city": "সিলেট",
+      "keywords": "homeopathy medicine bottles natural",
+      "theme": {
+        "id": "midnight-gold",
+        "primary": "#1f2937",
+        "accent": "#d4af37",
+        "surface": "#f8f8f6",
+        "ink": "#0d1117",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/homeopathy-clinic"
+    },
+    {
+      "id": 15,
+      "slug": "pest-control",
+      "nameBn": "পেস্ট কন্ট্রোল সার্ভিস",
+      "nameEn": "Pest Control Service",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 1,
+      "brand": "কীটমুক্ত",
+      "city": "ঢাকা",
+      "keywords": "pest control technician spraying service",
+      "theme": {
+        "id": "ruby-slate",
+        "primary": "#9f1239",
+        "accent": "#64748b",
+        "surface": "#fdf7f8",
+        "ink": "#24110f",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/pest-control"
+    },
+    {
+      "id": 16,
+      "slug": "water-tank-cleaning",
+      "nameBn": "ওয়াটার ট্যাংক ক্লিনিং",
+      "nameEn": "Water Tank Cleaning",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 2,
+      "brand": "শুদ্ধ পানি",
+      "city": "ঢাকা",
+      "keywords": "water tank cleaning worker service",
+      "theme": {
+        "id": "cyan-deep",
+        "primary": "#0e7490",
+        "accent": "#f97316",
+        "surface": "#f5fbfc",
+        "ink": "#08222a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/water-tank-cleaning"
+    },
+    {
+      "id": 17,
+      "slug": "packers-movers",
+      "nameBn": "প্যাকার্স অ্যান্ড মুভার্স",
+      "nameEn": "Packers & Movers",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 2,
+      "brand": "নিরাপদ মুভার্স",
+      "city": "চট্টগ্রাম",
+      "keywords": "moving boxes truck relocation service",
+      "theme": {
+        "id": "moss-cream",
+        "primary": "#3f6212",
+        "accent": "#fcd34d",
+        "surface": "#fafaf4",
+        "ink": "#171c0d",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/packers-movers"
+    },
+    {
+      "id": 18,
+      "slug": "solar-installer",
+      "nameBn": "সোলার প্যানেল ইনস্টলার",
+      "nameEn": "Solar Panel Installer",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 1,
+      "brand": "সূর্য শক্তি",
+      "city": "রাজশাহী",
+      "keywords": "solar panels rooftop installation",
+      "theme": {
+        "id": "steel-indigo",
+        "primary": "#1e40af",
+        "accent": "#f59e0b",
+        "surface": "#f6f8fd",
+        "ink": "#0c1533",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/solar-installer"
+    },
+    {
+      "id": 19,
+      "slug": "ac-fridge-repair",
+      "nameBn": "এসি ও ফ্রিজ সার্ভিসিং",
+      "nameEn": "AC & Fridge Repair",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 2,
+      "brand": "শীতল টেক",
+      "city": "ঢাকা",
+      "keywords": "air conditioner repair technician",
+      "theme": {
+        "id": "wine-olive",
+        "primary": "#6b21a8",
+        "accent": "#65a30d",
+        "surface": "#faf7fd",
+        "ink": "#1a0f26",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/ac-fridge-repair"
+    },
+    {
+      "id": 20,
+      "slug": "tailor-boutique",
+      "nameBn": "টেইলর ও ব্লাউজ টেইলারিং",
+      "nameEn": "Tailor & Blouse Stitching",
+      "archetype": "A2",
+      "category": "local-service",
+      "tier": 3,
+      "brand": "মাপের ঘর",
+      "city": "সিলেট",
+      "keywords": "tailor sewing machine fabric measuring",
+      "theme": {
+        "id": "clay-teal",
+        "primary": "#b45309",
+        "accent": "#0d9488",
+        "surface": "#fdf9f4",
+        "ink": "#241708",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "quote",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/tailor-boutique"
+    },
+    {
+      "id": 21,
+      "slug": "cloud-kitchen-biryani",
+      "nameBn": "ক্লাউড কিচেন (বিরিয়ানি)",
+      "nameEn": "Cloud Kitchen (Biryani)",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 1,
+      "brand": "ঢাকাই হাঁড়ি",
+      "city": "ঢাকা",
+      "keywords": "biryani rice traditional food",
+      "theme": {
+        "id": "teal-amber",
+        "primary": "#0f766e",
+        "accent": "#f59e0b",
+        "surface": "#f7faf9",
+        "ink": "#0b1220",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/cloud-kitchen-biryani"
+    },
+    {
+      "id": 22,
+      "slug": "restaurant-dinein",
+      "nameBn": "রেস্টুরেন্ট (ডাইন-ইন)",
+      "nameEn": "Restaurant Dine-in",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 1,
+      "brand": "নদীর ধার",
+      "city": "সিলেট",
+      "keywords": "restaurant interior dining table food",
+      "theme": {
+        "id": "indigo-rose",
+        "primary": "#4338ca",
+        "accent": "#f43f5e",
+        "surface": "#f6f7fb",
+        "ink": "#111329",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/restaurant-dinein"
+    },
+    {
+      "id": 23,
+      "slug": "cafe-brand",
+      "nameBn": "ক্যাফে",
+      "nameEn": "Café",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 2,
+      "brand": "কফি কোণ",
+      "city": "ঢাকা",
+      "keywords": "coffee shop cafe interior latte",
+      "theme": {
+        "id": "emerald-lime",
+        "primary": "#047857",
+        "accent": "#84cc16",
+        "surface": "#f6faf7",
+        "ink": "#0c1a14",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/cafe-brand"
+    },
+    {
+      "id": 24,
+      "slug": "bakery-cake",
+      "nameBn": "বেকারি ও কেক শপ",
+      "nameEn": "Bakery & Cake Shop",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 2,
+      "brand": "মিষ্টি মুহূর্ত",
+      "city": "ঢাকা",
+      "keywords": "bakery cakes pastry display",
+      "theme": {
+        "id": "slate-orange",
+        "primary": "#334155",
+        "accent": "#fb923c",
+        "surface": "#f8fafc",
+        "ink": "#0f172a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/bakery-cake"
+    },
+    {
+      "id": 25,
+      "slug": "catering-service",
+      "nameBn": "ক্যাটারিং সার্ভিস",
+      "nameEn": "Catering Service",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 2,
+      "brand": "ভোজ বাড়ি",
+      "city": "চট্টগ্রাম",
+      "keywords": "catering buffet event food service",
+      "theme": {
+        "id": "maroon-gold",
+        "primary": "#7f1d1d",
+        "accent": "#eab308",
+        "surface": "#fbf7f4",
+        "ink": "#231414",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/catering-service"
+    },
+    {
+      "id": 26,
+      "slug": "pitha-dessert",
+      "nameBn": "পিঠা ও ডেজার্ট ব্র্যান্ড",
+      "nameEn": "Pitha & Dessert Brand",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 3,
+      "brand": "শীতের পিঠা",
+      "city": "ঢাকা",
+      "keywords": "traditional bengali dessert pitha sweets",
+      "theme": {
+        "id": "navy-cyan",
+        "primary": "#1e3a8a",
+        "accent": "#22d3ee",
+        "surface": "#f5f8ff",
+        "ink": "#0b1633",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/pitha-dessert"
+    },
+    {
+      "id": 27,
+      "slug": "food-delivery",
+      "nameBn": "ফুড ডেলিভারি প্ল্যাটফর্ম",
+      "nameEn": "Food Delivery Platform",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 3,
+      "brand": "ঘরে খাবার",
+      "city": "ঢাকা",
+      "keywords": "food delivery rider bag city",
+      "theme": {
+        "id": "plum-pink",
+        "primary": "#86198f",
+        "accent": "#f472b6",
+        "surface": "#fdf7fd",
+        "ink": "#1f0f24",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/food-delivery"
+    },
+    {
+      "id": 28,
+      "slug": "hotel-resort",
+      "nameBn": "হোটেল ও রিসোর্ট",
+      "nameEn": "Hotel & Resort",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 1,
+      "brand": "সবুজ বন রিসোর্ট",
+      "city": "কক্সবাজার",
+      "keywords": "resort hotel pool sea view",
+      "theme": {
+        "id": "forest-copper",
+        "primary": "#166534",
+        "accent": "#d97706",
+        "surface": "#f7faf6",
+        "ink": "#0f1b12",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/hotel-resort"
+    },
+    {
+      "id": 29,
+      "slug": "travel-agency",
+      "nameBn": "ট্রাভেল এজেন্সি",
+      "nameEn": "Travel Agency",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 2,
+      "brand": "পথিক ট্রাভেলস",
+      "city": "ঢাকা",
+      "keywords": "travel agency airport passport tickets",
+      "theme": {
+        "id": "charcoal-neon",
+        "primary": "#18181b",
+        "accent": "#a3e635",
+        "surface": "#f7f7f8",
+        "ink": "#101012",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/travel-agency"
+    },
+    {
+      "id": 30,
+      "slug": "tour-operator",
+      "nameBn": "ট্যুর অপারেটর (দেশীয়)",
+      "nameEn": "Domestic Tour Operator",
+      "archetype": "A3",
+      "category": "food-travel",
+      "tier": 2,
+      "brand": "পাহাড় ডাকছে",
+      "city": "সিলেট",
+      "keywords": "bengali hills tea garden travel",
+      "theme": {
+        "id": "sky-coral",
+        "primary": "#0369a1",
+        "accent": "#fb7185",
+        "surface": "#f6fbff",
+        "ink": "#0a1a26",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "booking",
+        "menu"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/tour-operator"
+    },
+    {
+      "id": 31,
+      "slug": "coaching-center",
+      "nameBn": "কোচিং সেন্টার",
+      "nameEn": "Coaching Center",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 1,
+      "brand": "মেধা কোচিং",
+      "city": "ঢাকা",
+      "keywords": "students classroom coaching study",
+      "theme": {
+        "id": "olive-brick",
+        "primary": "#4d7c0f",
+        "accent": "#b91c1c",
+        "surface": "#f9faf5",
+        "ink": "#161a10",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/coaching-center"
+    },
+    {
+      "id": 32,
+      "slug": "school-preschool",
+      "nameBn": "স্কুল ও প্রিস্কুল",
+      "nameEn": "School & Preschool",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 2,
+      "brand": "ছোট্ট পাঠশালা",
+      "city": "সিলেট",
+      "keywords": "preschool children classroom learning",
+      "theme": {
+        "id": "violet-teal",
+        "primary": "#6d28d9",
+        "accent": "#14b8a6",
+        "surface": "#f8f6ff",
+        "ink": "#150f2b",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/school-preschool"
+    },
+    {
+      "id": 33,
+      "slug": "online-lms",
+      "nameBn": "অনলাইন LMS প্ল্যাটফর্ম",
+      "nameEn": "Online LMS Platform",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 1,
+      "brand": "শিখন",
+      "city": "ঢাকা",
+      "keywords": "online learning laptop course video",
+      "theme": {
+        "id": "brown-sand",
+        "primary": "#78350f",
+        "accent": "#e7b96a",
+        "surface": "#fdfaf5",
+        "ink": "#241509",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/online-lms"
+    },
+    {
+      "id": 34,
+      "slug": "language-school",
+      "nameBn": "ভাষা শিক্ষা (IELTS/Spoken)",
+      "nameEn": "Language School IELTS",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 2,
+      "brand": "ফ্লুয়েন্ট হাউস",
+      "city": "ঢাকা",
+      "keywords": "english language class students books",
+      "theme": {
+        "id": "midnight-gold",
+        "primary": "#1f2937",
+        "accent": "#d4af37",
+        "surface": "#f8f8f6",
+        "ink": "#0d1117",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/language-school"
+    },
+    {
+      "id": 35,
+      "slug": "it-training",
+      "nameBn": "স্কিল ও আইটি ট্রেনিং",
+      "nameEn": "Skill & IT Training",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 2,
+      "brand": "স্কিল ব্রিজ",
+      "city": "ঢাকা",
+      "keywords": "coding bootcamp computer lab training",
+      "theme": {
+        "id": "ruby-slate",
+        "primary": "#9f1239",
+        "accent": "#64748b",
+        "surface": "#fdf7f8",
+        "ink": "#24110f",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/it-training"
+    },
+    {
+      "id": 36,
+      "slug": "hifz-madrasa",
+      "nameBn": "হিফজ ও মাদরাসা",
+      "nameEn": "Hifz & Madrasa",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 3,
+      "brand": "নূরানী হিফজখানা",
+      "city": "হবিগঞ্জ",
+      "keywords": "islamic school quran study children",
+      "theme": {
+        "id": "cyan-deep",
+        "primary": "#0e7490",
+        "accent": "#f97316",
+        "surface": "#f5fbfc",
+        "ink": "#08222a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/hifz-madrasa"
+    },
+    {
+      "id": 37,
+      "slug": "driving-school",
+      "nameBn": "ড্রাইভিং স্কুল",
+      "nameEn": "Driving School",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 3,
+      "brand": "সাবধানে ড্রাইভিং",
+      "city": "ঢাকা",
+      "keywords": "driving school car training instructor",
+      "theme": {
+        "id": "moss-cream",
+        "primary": "#3f6212",
+        "accent": "#fcd34d",
+        "surface": "#fafaf4",
+        "ink": "#171c0d",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/driving-school"
+    },
+    {
+      "id": 38,
+      "slug": "music-art-school",
+      "nameBn": "মিউজিক ও আর্ট স্কুল",
+      "nameEn": "Music & Art School",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 3,
+      "brand": "সুরের পাঠশালা",
+      "city": "ঢাকা",
+      "keywords": "music school piano art class kids",
+      "theme": {
+        "id": "steel-indigo",
+        "primary": "#1e40af",
+        "accent": "#f59e0b",
+        "surface": "#f6f8fd",
+        "ink": "#0c1533",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/music-art-school"
+    },
+    {
+      "id": 39,
+      "slug": "admission-consultancy",
+      "nameBn": "অ্যাডমিশন কনসালট্যান্সি",
+      "nameEn": "Admission Consultancy",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 2,
+      "brand": "স্বপ্নপথ",
+      "city": "ঢাকা",
+      "keywords": "university campus students admission",
+      "theme": {
+        "id": "wine-olive",
+        "primary": "#6b21a8",
+        "accent": "#65a30d",
+        "surface": "#faf7fd",
+        "ink": "#1a0f26",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/admission-consultancy"
+    },
+    {
+      "id": 40,
+      "slug": "tutor-marketplace",
+      "nameBn": "টিউটর মার্কেটপ্লেস",
+      "nameEn": "Tutor Marketplace",
+      "archetype": "A4",
+      "category": "education",
+      "tier": 3,
+      "brand": "শিক্ষক খুঁজি",
+      "city": "ঢাকা",
+      "keywords": "tutor teaching student home tuition",
+      "theme": {
+        "id": "clay-teal",
+        "primary": "#b45309",
+        "accent": "#0d9488",
+        "surface": "#fdf9f4",
+        "ink": "#241708",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "enroll",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/tutor-marketplace"
+    },
+    {
+      "id": 41,
+      "slug": "hospital-multidept",
+      "nameBn": "হাসপাতাল (মাল্টি-ডিপার্টমেন্ট)",
+      "nameEn": "Multi-department Hospital",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 1,
+      "brand": "আশ্রয় হাসপাতাল",
+      "city": "ঢাকা",
+      "keywords": "hospital building medical staff corridor",
+      "theme": {
+        "id": "teal-amber",
+        "primary": "#0f766e",
+        "accent": "#f59e0b",
+        "surface": "#f7faf9",
+        "ink": "#0b1220",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/hospital-multidept"
+    },
+    {
+      "id": 42,
+      "slug": "pharmacy-online",
+      "nameBn": "ফার্মেসি (অনলাইন অর্ডার)",
+      "nameEn": "Online Pharmacy",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 2,
+      "brand": "ঔষধ ঘর",
+      "city": "ঢাকা",
+      "keywords": "pharmacy shelves medicine pharmacist",
+      "theme": {
+        "id": "indigo-rose",
+        "primary": "#4338ca",
+        "accent": "#f43f5e",
+        "surface": "#f6f7fb",
+        "ink": "#111329",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/pharmacy-online"
+    },
+    {
+      "id": 43,
+      "slug": "physiotherapy",
+      "nameBn": "ফিজিওথেরাপি সেন্টার",
+      "nameEn": "Physiotherapy Center",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 2,
+      "brand": "চলার প্রত্যয়",
+      "city": "সিলেট",
+      "keywords": "physiotherapy rehabilitation exercise clinic",
+      "theme": {
+        "id": "emerald-lime",
+        "primary": "#047857",
+        "accent": "#84cc16",
+        "surface": "#f6faf7",
+        "ink": "#0c1a14",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/physiotherapy"
+    },
+    {
+      "id": 44,
+      "slug": "diagnostic-lab-report",
+      "nameBn": "ডায়াগনস্টিক ল্যাব (রিপোর্ট পোর্টাল)",
+      "nameEn": "Diagnostic Lab Reports",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 1,
+      "brand": "পরীক্ষা ল্যাব",
+      "city": "চট্টগ্রাম",
+      "keywords": "lab report microscope scientist",
+      "theme": {
+        "id": "slate-orange",
+        "primary": "#334155",
+        "accent": "#fb923c",
+        "surface": "#f8fafc",
+        "ink": "#0f172a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/diagnostic-lab-report"
+    },
+    {
+      "id": 45,
+      "slug": "eye-hospital",
+      "nameBn": "আই হসপিটাল",
+      "nameEn": "Eye Hospital",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 3,
+      "brand": "দৃষ্টি কেয়ার",
+      "city": "ঢাকা",
+      "keywords": "eye examination ophthalmology clinic",
+      "theme": {
+        "id": "maroon-gold",
+        "primary": "#7f1d1d",
+        "accent": "#eab308",
+        "surface": "#fbf7f4",
+        "ink": "#231414",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/eye-hospital"
+    },
+    {
+      "id": 46,
+      "slug": "medical-tourism",
+      "nameBn": "মেডিকেল টুরিজম",
+      "nameEn": "Medical Tourism",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 3,
+      "brand": "সুস্থ যাত্রা",
+      "city": "ঢাকা",
+      "keywords": "medical travel hospital abroad patient",
+      "theme": {
+        "id": "navy-cyan",
+        "primary": "#1e3a8a",
+        "accent": "#22d3ee",
+        "surface": "#f5f8ff",
+        "ink": "#0b1633",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/medical-tourism"
+    },
+    {
+      "id": 47,
+      "slug": "health-package",
+      "nameBn": "হেলথ প্যাকেজ ও ইনস্যুরেন্স",
+      "nameEn": "Health Packages",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 3,
+      "brand": "সুস্থতা প্ল্যান",
+      "city": "ঢাকা",
+      "keywords": "health insurance family doctor",
+      "theme": {
+        "id": "plum-pink",
+        "primary": "#86198f",
+        "accent": "#f472b6",
+        "surface": "#fdf7fd",
+        "ink": "#1f0f24",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/health-package"
+    },
+    {
+      "id": 48,
+      "slug": "ambulance-service",
+      "nameBn": "অ্যাম্বুলেন্স সার্ভিস",
+      "nameEn": "Ambulance Service",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 3,
+      "brand": "জীবন সেবা",
+      "city": "ঢাকা",
+      "keywords": "ambulance emergency medical vehicle",
+      "theme": {
+        "id": "forest-copper",
+        "primary": "#166534",
+        "accent": "#d97706",
+        "surface": "#f7faf6",
+        "ink": "#0f1b12",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/ambulance-service"
+    },
+    {
+      "id": 49,
+      "slug": "nutrition-diet",
+      "nameBn": "নিউট্রিশন ও ডায়েট ক্লিনিক",
+      "nameEn": "Nutrition & Diet Clinic",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 3,
+      "brand": "সুষম",
+      "city": "ঢাকা",
+      "keywords": "healthy food diet nutrition planning",
+      "theme": {
+        "id": "charcoal-neon",
+        "primary": "#18181b",
+        "accent": "#a3e635",
+        "surface": "#f7f7f8",
+        "ink": "#101012",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/nutrition-diet"
+    },
+    {
+      "id": 50,
+      "slug": "veterinary-clinic",
+      "nameBn": "ভেটেরিনারি ক্লিনিক",
+      "nameEn": "Veterinary Clinic",
+      "archetype": "A5",
+      "category": "health",
+      "tier": 3,
+      "brand": "পশু বন্ধু",
+      "city": "সিলেট",
+      "keywords": "veterinary clinic dog pet doctor",
+      "theme": {
+        "id": "sky-coral",
+        "primary": "#0369a1",
+        "accent": "#fb7185",
+        "surface": "#f6fbff",
+        "ink": "#0a1a26",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "slots",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/veterinary-clinic"
+    },
+    {
+      "id": 51,
+      "slug": "real-estate-agency",
+      "nameBn": "রিয়েল এস্টেট এজেন্সি",
+      "nameEn": "Real Estate Agency",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 1,
+      "brand": "নগর বাড়ি",
+      "city": "ঢাকা",
+      "keywords": "apartment building city real estate",
+      "theme": {
+        "id": "olive-brick",
+        "primary": "#4d7c0f",
+        "accent": "#b91c1c",
+        "surface": "#f9faf5",
+        "ink": "#161a10",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/real-estate-agency"
+    },
+    {
+      "id": 52,
+      "slug": "developer-project",
+      "nameBn": "ডেভেলপার প্রজেক্ট শোকেস",
+      "nameEn": "Developer Project Showcase",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 1,
+      "brand": "সোনার বাংলা হাউজিং",
+      "city": "ঢাকা",
+      "keywords": "modern residential building architecture",
+      "theme": {
+        "id": "violet-teal",
+        "primary": "#6d28d9",
+        "accent": "#14b8a6",
+        "surface": "#f8f6ff",
+        "ink": "#150f2b",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/developer-project"
+    },
+    {
+      "id": 53,
+      "slug": "flat-rental",
+      "nameBn": "ফ্ল্যাট ও বাসা ভাড়া",
+      "nameEn": "Flat & Home Rental",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 2,
+      "brand": "ভাড়া বাজার",
+      "city": "ঢাকা",
+      "keywords": "apartment interior living room rental",
+      "theme": {
+        "id": "brown-sand",
+        "primary": "#78350f",
+        "accent": "#e7b96a",
+        "surface": "#fdfaf5",
+        "ink": "#241509",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/flat-rental"
+    },
+    {
+      "id": 54,
+      "slug": "interior-design",
+      "nameBn": "ইন্টেরিয়র ডিজাইন",
+      "nameEn": "Interior Design",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 1,
+      "brand": "ঘর সাজাই",
+      "city": "ঢাকা",
+      "keywords": "interior design living room modern",
+      "theme": {
+        "id": "midnight-gold",
+        "primary": "#1f2937",
+        "accent": "#d4af37",
+        "surface": "#f8f8f6",
+        "ink": "#0d1117",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/interior-design"
+    },
+    {
+      "id": 55,
+      "slug": "construction-contractor",
+      "nameBn": "কনস্ট্রাকশন কন্ট্রাক্টর",
+      "nameEn": "Construction Contractor",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 2,
+      "brand": "মজবুত নির্মাণ",
+      "city": "চট্টগ্রাম",
+      "keywords": "construction site building workers crane",
+      "theme": {
+        "id": "ruby-slate",
+        "primary": "#9f1239",
+        "accent": "#64748b",
+        "surface": "#fdf7f8",
+        "ink": "#24110f",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/construction-contractor"
+    },
+    {
+      "id": 56,
+      "slug": "architect-studio",
+      "nameBn": "আর্কিটেক্ট স্টুডিও",
+      "nameEn": "Architect Studio",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 3,
+      "brand": "রেখা স্থপতি",
+      "city": "ঢাকা",
+      "keywords": "architecture model blueprint studio",
+      "theme": {
+        "id": "cyan-deep",
+        "primary": "#0e7490",
+        "accent": "#f97316",
+        "surface": "#f5fbfc",
+        "ink": "#08222a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/architect-studio"
+    },
+    {
+      "id": 57,
+      "slug": "land-plot",
+      "nameBn": "প্লট ও জমি বিক্রয়",
+      "nameEn": "Land & Plot Sales",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 2,
+      "brand": "সবুজ প্লট",
+      "city": "গাজীপুর",
+      "keywords": "land plot green field development",
+      "theme": {
+        "id": "moss-cream",
+        "primary": "#3f6212",
+        "accent": "#fcd34d",
+        "surface": "#fafaf4",
+        "ink": "#171c0d",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/land-plot"
+    },
+    {
+      "id": 58,
+      "slug": "mess-hostel",
+      "nameBn": "মেস ও হোস্টেল ম্যানেজমেন্ট",
+      "nameEn": "Mess & Hostel Management",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 3,
+      "brand": "ছাত্র নিবাস",
+      "city": "ঢাকা",
+      "keywords": "hostel dormitory room students",
+      "theme": {
+        "id": "steel-indigo",
+        "primary": "#1e40af",
+        "accent": "#f59e0b",
+        "surface": "#f6f8fd",
+        "ink": "#0c1533",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/mess-hostel"
+    },
+    {
+      "id": 59,
+      "slug": "green-building",
+      "nameBn": "সোলার ও গ্রিন বিল্ডিং",
+      "nameEn": "Green Building Consultancy",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 3,
+      "brand": "সবুজ ছাদ",
+      "city": "ঢাকা",
+      "keywords": "green building rooftop garden solar",
+      "theme": {
+        "id": "wine-olive",
+        "primary": "#6b21a8",
+        "accent": "#65a30d",
+        "surface": "#faf7fd",
+        "ink": "#1a0f26",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/green-building"
+    },
+    {
+      "id": 60,
+      "slug": "home-renovation",
+      "nameBn": "হোম রেনোভেশন",
+      "nameEn": "Home Renovation",
+      "archetype": "A6",
+      "category": "real-estate",
+      "tier": 2,
+      "brand": "নবঘর",
+      "city": "ঢাকা",
+      "keywords": "home renovation interior work before after",
+      "theme": {
+        "id": "clay-teal",
+        "primary": "#b45309",
+        "accent": "#0d9488",
+        "surface": "#fdf9f4",
+        "ink": "#241708",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "emi",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/home-renovation"
+    },
+    {
+      "id": 61,
+      "slug": "rmg-garments",
+      "nameBn": "RMG ও গার্মেন্টস",
+      "nameEn": "RMG & Garments",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 1,
+      "brand": "প্রান্তিক apparels",
+      "city": "গাজীপুর",
+      "keywords": "garment factory sewing workers textile",
+      "theme": {
+        "id": "teal-amber",
+        "primary": "#0f766e",
+        "accent": "#f59e0b",
+        "surface": "#f7faf9",
+        "ink": "#0b1220",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/rmg-garments"
+    },
+    {
+      "id": 62,
+      "slug": "textile-mill",
+      "nameBn": "টেক্সটাইল মিল",
+      "nameEn": "Textile Mill",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 2,
+      "brand": "সূতা মিলস",
+      "city": "নারায়ণগঞ্জ",
+      "keywords": "textile mill fabric rolls industrial",
+      "theme": {
+        "id": "indigo-rose",
+        "primary": "#4338ca",
+        "accent": "#f43f5e",
+        "surface": "#f6f7fb",
+        "ink": "#111329",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/textile-mill"
+    },
+    {
+      "id": 63,
+      "slug": "export-import",
+      "nameBn": "এক্সপোর্ট-ইমপোর্ট কোম্পানি",
+      "nameEn": "Export-Import Company",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 2,
+      "brand": "বাণিজ্য লিংক",
+      "city": "চট্টগ্রাম",
+      "keywords": "shipping container port cargo trade",
+      "theme": {
+        "id": "emerald-lime",
+        "primary": "#047857",
+        "accent": "#84cc16",
+        "surface": "#f6faf7",
+        "ink": "#0c1a14",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/export-import"
+    },
+    {
+      "id": 64,
+      "slug": "logistics-courier",
+      "nameBn": "লজিস্টিকস ও কুরিয়ার",
+      "nameEn": "Logistics & Courier",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 1,
+      "brand": "দ্রুত পথ",
+      "city": "ঢাকা",
+      "keywords": "logistics warehouse delivery van parcel",
+      "theme": {
+        "id": "slate-orange",
+        "primary": "#334155",
+        "accent": "#fb923c",
+        "surface": "#f8fafc",
+        "ink": "#0f172a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/logistics-courier"
+    },
+    {
+      "id": 65,
+      "slug": "manufacturing-power",
+      "nameBn": "ম্যানুফ্যাকচারিং ও পাওয়ার",
+      "nameEn": "Manufacturing & Power",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 3,
+      "brand": "শক্তি উৎপাদন",
+      "city": "চট্টগ্রাম",
+      "keywords": "factory machinery industrial plant",
+      "theme": {
+        "id": "maroon-gold",
+        "primary": "#7f1d1d",
+        "accent": "#eab308",
+        "surface": "#fbf7f4",
+        "ink": "#231414",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/manufacturing-power"
+    },
+    {
+      "id": 66,
+      "slug": "law-firm",
+      "nameBn": "ল অ্যান্ড কনসালট্যান্সি ফার্ম",
+      "nameEn": "Law & Consultancy Firm",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 2,
+      "brand": "ন্যায় চেম্বার",
+      "city": "ঢাকা",
+      "keywords": "law firm office books legal",
+      "theme": {
+        "id": "navy-cyan",
+        "primary": "#1e3a8a",
+        "accent": "#22d3ee",
+        "surface": "#f5f8ff",
+        "ink": "#0b1633",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/law-firm"
+    },
+    {
+      "id": 67,
+      "slug": "ca-firm",
+      "nameBn": "CA ও অ্যাকাউন্টিং ফার্ম",
+      "nameEn": "CA & Accounting Firm",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 2,
+      "brand": "হিসাব ঘর",
+      "city": "ঢাকা",
+      "keywords": "accounting office calculator documents",
+      "theme": {
+        "id": "plum-pink",
+        "primary": "#86198f",
+        "accent": "#f472b6",
+        "surface": "#fdf7fd",
+        "ink": "#1f0f24",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/ca-firm"
+    },
+    {
+      "id": 68,
+      "slug": "ngo-foundation",
+      "nameBn": "NGO ও ফাউন্ডেশন",
+      "nameEn": "NGO & Foundation",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 1,
+      "brand": "আলো ফাউন্ডেশন",
+      "city": "ঢাকা",
+      "keywords": "ngo volunteers community help charity",
+      "theme": {
+        "id": "forest-copper",
+        "primary": "#166534",
+        "accent": "#d97706",
+        "surface": "#f7faf6",
+        "ink": "#0f1b12",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/ngo-foundation"
+    },
+    {
+      "id": 69,
+      "slug": "school-board",
+      "nameBn": "স্কুল ও কলেজ বোর্ড",
+      "nameEn": "School & College Board",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 3,
+      "brand": "শিক্ষা পরিষদ",
+      "city": "ঢাকা",
+      "keywords": "school building campus students",
+      "theme": {
+        "id": "charcoal-neon",
+        "primary": "#18181b",
+        "accent": "#a3e635",
+        "surface": "#f7f7f8",
+        "ink": "#101012",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/school-board"
+    },
+    {
+      "id": 70,
+      "slug": "govt-service-portal",
+      "nameBn": "সরকারি সেবা পোর্টাল",
+      "nameEn": "Government Service Portal",
+      "archetype": "A7",
+      "category": "corporate",
+      "tier": 3,
+      "brand": "নাগরিক সেবা",
+      "city": "ঢাকা",
+      "keywords": "government building office public service",
+      "theme": {
+        "id": "sky-coral",
+        "primary": "#0369a1",
+        "accent": "#fb7185",
+        "surface": "#f6fbff",
+        "ink": "#0a1a26",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "rfq",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/govt-service-portal"
+    },
+    {
+      "id": 71,
+      "slug": "doctor-appointment-system",
+      "nameBn": "ডক্টর অ্যাপয়েন্টমেন্ট সিস্টেম",
+      "nameEn": "Doctor Appointment System",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 1,
+      "brand": "সিরিয়াল বুক",
+      "city": "ঢাকা",
+      "keywords": "doctor appointment schedule clinic",
+      "theme": {
+        "id": "olive-brick",
+        "primary": "#4d7c0f",
+        "accent": "#b91c1c",
+        "surface": "#f9faf5",
+        "ink": "#161a10",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/doctor-appointment-system"
+    },
+    {
+      "id": 72,
+      "slug": "hotel-booking-engine",
+      "nameBn": "হোটেল বুকিং ইঞ্জিন",
+      "nameEn": "Hotel Booking Engine",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 2,
+      "brand": "রুম বুক",
+      "city": "কক্সবাজার",
+      "keywords": "hotel room booking reception",
+      "theme": {
+        "id": "violet-teal",
+        "primary": "#6d28d9",
+        "accent": "#14b8a6",
+        "surface": "#f8f6ff",
+        "ink": "#150f2b",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/hotel-booking-engine"
+    },
+    {
+      "id": 73,
+      "slug": "event-hall-booking",
+      "nameBn": "ইভেন্ট ও কনফারেন্স হল",
+      "nameEn": "Event & Conference Hall",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 2,
+      "brand": "মিলনায়তন",
+      "city": "ঢাকা",
+      "keywords": "conference hall event stage wedding",
+      "theme": {
+        "id": "brown-sand",
+        "primary": "#78350f",
+        "accent": "#e7b96a",
+        "surface": "#fdfaf5",
+        "ink": "#241509",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/event-hall-booking"
+    },
+    {
+      "id": 74,
+      "slug": "salon-spa-booking",
+      "nameBn": "স্যালন ও স্পা বুকিং",
+      "nameEn": "Salon & Spa Booking",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 1,
+      "brand": "সাজ স্টুডিও",
+      "city": "ঢাকা",
+      "keywords": "salon spa beauty treatment interior",
+      "theme": {
+        "id": "midnight-gold",
+        "primary": "#1f2937",
+        "accent": "#d4af37",
+        "surface": "#f8f8f6",
+        "ink": "#0d1117",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/salon-spa-booking"
+    },
+    {
+      "id": 75,
+      "slug": "turf-playground",
+      "nameBn": "টার্ফ ও প্লে-গ্রাউন্ড",
+      "nameEn": "Turf & Playground",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 3,
+      "brand": "খেলার মাঠ",
+      "city": "ঢাকা",
+      "keywords": "football turf field night lights",
+      "theme": {
+        "id": "ruby-slate",
+        "primary": "#9f1239",
+        "accent": "#64748b",
+        "surface": "#fdf7f8",
+        "ink": "#24110f",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/turf-playground"
+    },
+    {
+      "id": 76,
+      "slug": "coaching-registration",
+      "nameBn": "কোচিং ব্যাচ রেজিস্ট্রেশন",
+      "nameEn": "Coaching Batch Registration",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 2,
+      "brand": "ব্যাচ ভর্তি",
+      "city": "ঢাকা",
+      "keywords": "classroom students registration desk",
+      "theme": {
+        "id": "cyan-deep",
+        "primary": "#0e7490",
+        "accent": "#f97316",
+        "surface": "#f5fbfc",
+        "ink": "#08222a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/coaching-registration"
+    },
+    {
+      "id": 77,
+      "slug": "garage-job-card",
+      "nameBn": "গ্যারেজ ও সার্ভিস জব কার্ড",
+      "nameEn": "Garage Service Job Card",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 2,
+      "brand": "মোটর কেয়ার",
+      "city": "ঢাকা",
+      "keywords": "car garage mechanic workshop",
+      "theme": {
+        "id": "moss-cream",
+        "primary": "#3f6212",
+        "accent": "#fcd34d",
+        "surface": "#fafaf4",
+        "ink": "#171c0d",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/garage-job-card"
+    },
+    {
+      "id": 78,
+      "slug": "rent-a-car",
+      "nameBn": "রেন্ট-এ-কার ও ড্রাইভার",
+      "nameEn": "Rent-a-Car & Driver",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 3,
+      "brand": "পথ চালক",
+      "city": "ঢাকা",
+      "keywords": "rental car driver road city",
+      "theme": {
+        "id": "steel-indigo",
+        "primary": "#1e40af",
+        "accent": "#f59e0b",
+        "surface": "#f6f8fd",
+        "ink": "#0c1533",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/rent-a-car"
+    },
+    {
+      "id": 79,
+      "slug": "bus-launch-ticketing",
+      "nameBn": "বাস ও লঞ্চ টিকিটিং",
+      "nameEn": "Bus & Launch Ticketing",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 3,
+      "brand": "সফর টিকিট",
+      "city": "ঢাকা",
+      "keywords": "bus terminal launch river transport",
+      "theme": {
+        "id": "wine-olive",
+        "primary": "#6b21a8",
+        "accent": "#65a30d",
+        "surface": "#faf7fd",
+        "ink": "#1a0f26",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/bus-launch-ticketing"
+    },
+    {
+      "id": 80,
+      "slug": "multi-branch-orders",
+      "nameBn": "মাল্টি-ব্রাঞ্চ অর্ডার ম্যানেজমেন্ট",
+      "nameEn": "Multi-branch Order Management",
+      "archetype": "A8",
+      "category": "booking-system",
+      "tier": 1,
+      "brand": "শাখা সেলস",
+      "city": "ঢাকা",
+      "keywords": "retail store branches staff counter",
+      "theme": {
+        "id": "clay-teal",
+        "primary": "#b45309",
+        "accent": "#0d9488",
+        "surface": "#fdf9f4",
+        "ink": "#241708",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/multi-branch-orders"
+    },
+    {
+      "id": 81,
+      "slug": "crm-lead-pipeline",
+      "nameBn": "CRM ও লিড পাইপলাইন",
+      "nameEn": "CRM & Lead Pipeline",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 1,
+      "brand": "লিড বোর্ড",
+      "city": "ঢাকা",
+      "keywords": "business team office laptop meeting",
+      "theme": {
+        "id": "teal-amber",
+        "primary": "#0f766e",
+        "accent": "#f59e0b",
+        "surface": "#f7faf9",
+        "ink": "#0b1220",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/crm-lead-pipeline"
+    },
+    {
+      "id": 82,
+      "slug": "inventory-stock",
+      "nameBn": "ইনভেন্টরি ও স্টক",
+      "nameEn": "Inventory & Stock",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 1,
+      "brand": "স্টক ঘর",
+      "city": "ঢাকা",
+      "keywords": "warehouse inventory boxes shelves",
+      "theme": {
+        "id": "indigo-rose",
+        "primary": "#4338ca",
+        "accent": "#f43f5e",
+        "surface": "#f6f7fb",
+        "ink": "#111329",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/inventory-stock"
+    },
+    {
+      "id": 83,
+      "slug": "sales-accounts-dashboard",
+      "nameBn": "সেলস ও অ্যাকাউন্টস ড্যাশবোর্ড",
+      "nameEn": "Sales & Accounts Dashboard",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 2,
+      "brand": "হিসাব ড্যাশ",
+      "city": "ঢাকা",
+      "keywords": "finance charts analytics desk",
+      "theme": {
+        "id": "emerald-lime",
+        "primary": "#047857",
+        "accent": "#84cc16",
+        "surface": "#f6faf7",
+        "ink": "#0c1a14",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/sales-accounts-dashboard"
+    },
+    {
+      "id": 84,
+      "slug": "hr-payroll",
+      "nameBn": "HR ও পে-রোল",
+      "nameEn": "HR & Payroll",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 2,
+      "brand": "কর্মী সেবা",
+      "city": "ঢাকা",
+      "keywords": "hr office employees payroll documents",
+      "theme": {
+        "id": "slate-orange",
+        "primary": "#334155",
+        "accent": "#fb923c",
+        "surface": "#f8fafc",
+        "ink": "#0f172a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/hr-payroll"
+    },
+    {
+      "id": 85,
+      "slug": "school-management",
+      "nameBn": "স্কুল ম্যানেজমেন্ট সিস্টেম",
+      "nameEn": "School Management System",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 2,
+      "brand": "শিক্ষা সফট",
+      "city": "ঢাকা",
+      "keywords": "school administration office students",
+      "theme": {
+        "id": "maroon-gold",
+        "primary": "#7f1d1d",
+        "accent": "#eab308",
+        "surface": "#fbf7f4",
+        "ink": "#231414",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/school-management"
+    },
+    {
+      "id": 86,
+      "slug": "clinic-erp",
+      "nameBn": "ক্লিনিক ও হাসপাতাল ERP",
+      "nameEn": "Clinic & Hospital ERP",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 3,
+      "brand": "চিকিৎসা সফট",
+      "city": "ঢাকা",
+      "keywords": "hospital reception medical records",
+      "theme": {
+        "id": "navy-cyan",
+        "primary": "#1e3a8a",
+        "accent": "#22d3ee",
+        "surface": "#f5f8ff",
+        "ink": "#0b1633",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/clinic-erp"
+    },
+    {
+      "id": 87,
+      "slug": "invoice-vat-billing",
+      "nameBn": "ইনভয়েস ও VAT বিলিং",
+      "nameEn": "Invoice & VAT Billing",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 3,
+      "brand": "বিল সহজ",
+      "city": "ঢাকা",
+      "keywords": "invoice billing paperwork calculator",
+      "theme": {
+        "id": "plum-pink",
+        "primary": "#86198f",
+        "accent": "#f472b6",
+        "surface": "#fdf7fd",
+        "ink": "#1f0f24",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/invoice-vat-billing"
+    },
+    {
+      "id": 88,
+      "slug": "task-project-management",
+      "nameBn": "টাস্ক ও প্রজেক্ট ম্যানেজমেন্ট",
+      "nameEn": "Task & Project Management",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 3,
+      "brand": "কাজ বোর্ড",
+      "city": "ঢাকা",
+      "keywords": "team planning board sticky notes",
+      "theme": {
+        "id": "forest-copper",
+        "primary": "#166534",
+        "accent": "#d97706",
+        "surface": "#f7faf6",
+        "ink": "#0f1b12",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/task-project-management"
+    },
+    {
+      "id": 89,
+      "slug": "saas-subscription",
+      "nameBn": "সাবস্ক্রিপশন SaaS",
+      "nameEn": "Subscription SaaS",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 2,
+      "brand": "প্লান বিল",
+      "city": "ঢাকা",
+      "keywords": "saas dashboard laptop analytics",
+      "theme": {
+        "id": "charcoal-neon",
+        "primary": "#18181b",
+        "accent": "#a3e635",
+        "surface": "#f7f7f8",
+        "ink": "#101012",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/saas-subscription"
+    },
+    {
+      "id": 90,
+      "slug": "affiliate-tracking",
+      "nameBn": "অ্যাফিলিয়েট ও রেফারেল ট্র্যাকিং",
+      "nameEn": "Affiliate & Referral Tracking",
+      "archetype": "A8",
+      "category": "software",
+      "tier": 3,
+      "brand": "রেফার লিংক",
+      "city": "ঢাকা",
+      "keywords": "affiliate marketing analytics laptop",
+      "theme": {
+        "id": "sky-coral",
+        "primary": "#0369a1",
+        "accent": "#fb7185",
+        "surface": "#f6fbff",
+        "ink": "#0a1a26",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "kanban",
+        "filter"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/affiliate-tracking"
+    },
+    {
+      "id": 91,
+      "slug": "developer-portfolio",
+      "nameBn": "ডেভেলপার পোর্টফোলিও",
+      "nameEn": "Developer Portfolio",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 1,
+      "brand": "মইন উদ্দিন",
+      "city": "হবিগঞ্জ",
+      "keywords": "developer workspace code laptop",
+      "theme": {
+        "id": "olive-brick",
+        "primary": "#4d7c0f",
+        "accent": "#b91c1c",
+        "surface": "#f9faf5",
+        "ink": "#161a10",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/developer-portfolio"
+    },
+    {
+      "id": 92,
+      "slug": "photographer-portfolio",
+      "nameBn": "ফটোগ্রাফার পোর্টফোলিও",
+      "nameEn": "Photographer Portfolio",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 2,
+      "brand": "আলো ছবি",
+      "city": "ঢাকা",
+      "keywords": "photographer camera studio portrait",
+      "theme": {
+        "id": "violet-teal",
+        "primary": "#6d28d9",
+        "accent": "#14b8a6",
+        "surface": "#f8f6ff",
+        "ink": "#150f2b",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/photographer-portfolio"
+    },
+    {
+      "id": 93,
+      "slug": "designer-portfolio",
+      "nameBn": "গ্রাফিক ও ইন্টেরিয়র ডিজাইনার",
+      "nameEn": "Designer Portfolio",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 2,
+      "brand": "রঙ তুলি",
+      "city": "ঢাকা",
+      "keywords": "graphic designer workspace tools colors",
+      "theme": {
+        "id": "brown-sand",
+        "primary": "#78350f",
+        "accent": "#e7b96a",
+        "surface": "#fdfaf5",
+        "ink": "#241509",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/designer-portfolio"
+    },
+    {
+      "id": 94,
+      "slug": "makeup-bridal",
+      "nameBn": "মেকআপ আর্টিস্ট ও ব্রাইডাল",
+      "nameEn": "Makeup Artist & Bridal",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 3,
+      "brand": "বধূ সাজ",
+      "city": "ঢাকা",
+      "keywords": "bridal makeup artist wedding",
+      "theme": {
+        "id": "midnight-gold",
+        "primary": "#1f2937",
+        "accent": "#d4af37",
+        "surface": "#f8f8f6",
+        "ink": "#0d1117",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/makeup-bridal"
+    },
+    {
+      "id": 95,
+      "slug": "wedding-planner",
+      "nameBn": "ইভেন্ট ও ওয়েডিং প্ল্যানার",
+      "nameEn": "Wedding Planner",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 2,
+      "brand": "স্বপ্নের আয়োজন",
+      "city": "ঢাকা",
+      "keywords": "wedding decoration stage event",
+      "theme": {
+        "id": "ruby-slate",
+        "primary": "#9f1239",
+        "accent": "#64748b",
+        "surface": "#fdf7f8",
+        "ink": "#24110f",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/wedding-planner"
+    },
+    {
+      "id": 96,
+      "slug": "news-portal",
+      "nameBn": "নিউজ পোর্টাল",
+      "nameEn": "News Portal",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 1,
+      "brand": "প্রতিদিন সংবাদ",
+      "city": "ঢাকা",
+      "keywords": "newspaper newsroom journalists camera",
+      "theme": {
+        "id": "cyan-deep",
+        "primary": "#0e7490",
+        "accent": "#f97316",
+        "surface": "#f5fbfc",
+        "ink": "#08222a",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/news-portal"
+    },
+    {
+      "id": 97,
+      "slug": "magazine-epaper",
+      "nameBn": "ম্যাগাজিন ও ই-পেপার",
+      "nameEn": "Magazine & E-paper",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 2,
+      "brand": "চিত্রপট",
+      "city": "ঢাকা",
+      "keywords": "magazine print design layout",
+      "theme": {
+        "id": "moss-cream",
+        "primary": "#3f6212",
+        "accent": "#fcd34d",
+        "surface": "#fafaf4",
+        "ink": "#171c0d",
+        "font": {
+          "id": "hind-jakarta",
+          "body": "Hind Siliguri",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/magazine-epaper"
+    },
+    {
+      "id": 98,
+      "slug": "tech-blog",
+      "nameBn": "ব্লগ ও টেক রিভিউ",
+      "nameEn": "Tech Blog & Reviews",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 3,
+      "brand": "টেক কথা",
+      "city": "ঢাকা",
+      "keywords": "blog writing tech gadgets desk",
+      "theme": {
+        "id": "steel-indigo",
+        "primary": "#1e40af",
+        "accent": "#f59e0b",
+        "surface": "#f6f8fd",
+        "ink": "#0c1533",
+        "font": {
+          "id": "noto-inter",
+          "body": "Noto Sans Bengali",
+          "display": "Inter"
+        }
+      },
+      "hero": "centered",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/tech-blog"
+    },
+    {
+      "id": 99,
+      "slug": "community-forum",
+      "nameBn": "কমিউনিটি ও ফোরাম",
+      "nameEn": "Community & Forum",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 3,
+      "brand": "আড্ডা ঘর",
+      "city": "ঢাকা",
+      "keywords": "people discussion community meetup",
+      "theme": {
+        "id": "wine-olive",
+        "primary": "#6b21a8",
+        "accent": "#65a30d",
+        "surface": "#faf7fd",
+        "ink": "#1a0f26",
+        "font": {
+          "id": "hind-playfair",
+          "body": "Hind Siliguri",
+          "display": "Playfair Display"
+        }
+      },
+      "hero": "bento",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/community-forum"
+    },
+    {
+      "id": 100,
+      "slug": "charity-campaign",
+      "nameBn": "চ্যারিটি ও ক্যাম্পেইন",
+      "nameEn": "Charity Campaign",
+      "archetype": "A9",
+      "category": "content",
+      "tier": 3,
+      "brand": "পাশে আছি",
+      "city": "ঢাকা",
+      "keywords": "charity donation volunteers helping hands",
+      "theme": {
+        "id": "clay-teal",
+        "primary": "#b45309",
+        "accent": "#0d9488",
+        "surface": "#fdf9f4",
+        "ink": "#241708",
+        "font": {
+          "id": "noto-jakarta",
+          "body": "Noto Sans Bengali",
+          "display": "Plus Jakarta Sans"
+        }
+      },
+      "hero": "split",
+      "interactive": [
+        "filter",
+        "search"
+      ],
+      "status": "pending",
+      "demoUrl": "/demo/charity-campaign"
+    }
+  ]
+}
