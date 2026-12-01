@@ -21,6 +21,18 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const queue = JSON.parse(await readFile(join(root, "data/queue.json"), "utf8"));
 const OUT = join(root, "public/demos");
 const FORCE = process.env.FORCE === "1";
+const CATEGORY_KEYWORD = {
+  ecommerce: "boutique shopping products",
+  "local-service": "service technician worker",
+  "food-travel": "restaurant food travel",
+  education: "students classroom learning",
+  health: "medical clinic doctor",
+  "real-estate": "apartment building interior",
+  corporate: "business office industry",
+  "booking-system": "appointment schedule office",
+  software: "dashboard analytics laptop",
+  content: "magazine writing desk",
+};
 const UNSPLASH = process.env.UNSPLASH_ACCESS_KEY;
 const PEXELS = process.env.PEXELS_API_KEY;
 
@@ -35,15 +47,26 @@ async function exists(p) {
   }
 }
 
+// Unsplash demo keys allow ~50 requests/hour. Tier-1 demos get their own
+// niche search; tier-2/3 reuse one search per category (cached below).
+const photoCache = new Map();
+let apiRemaining = Infinity;
+
 async function fetchPhoto(keyword, provider) {
   if (provider === "unsplash" && UNSPLASH) {
+    if (apiRemaining <= 2) return [];
+    if (photoCache.has(keyword)) return photoCache.get(keyword);
     const r = await fetch(
       `https://api.unsplash.com/search/photos?query=${encodeURIComponent(keyword)}&per_page=3&orientation=landscape`,
       { headers: { Authorization: `Client-ID ${UNSPLASH}` } },
     );
+    const rem = r.headers.get("x-ratelimit-remaining");
+    if (rem != null) apiRemaining = Number(rem);
     if (!r.ok) throw new Error(`unsplash ${r.status}`);
     const j = await r.json();
-    return (j.results ?? []).map((x) => x.urls?.regular).filter(Boolean);
+    const urls = (j.results ?? []).map((x) => x.urls?.regular).filter(Boolean);
+    photoCache.set(keyword, urls);
+    return urls;
   }
   if (provider === "pexels" && PEXELS) {
     const r = await fetch(
@@ -102,7 +125,8 @@ for (const t of queue.tasks) {
   const provider = UNSPLASH ? "unsplash" : PEXELS ? "pexels" : null;
   if (provider) {
     try {
-      const urls = await fetchPhoto(t.keywords, provider);
+      const keyword = t.tier === 1 ? t.keywords : (CATEGORY_KEYWORD[t.category] ?? t.keywords);
+      const urls = await fetchPhoto(keyword, provider);
       for (const u of urls.slice(0, 3)) {
         const res = await fetch(u);
         if (res.ok) buffers.push(Buffer.from(await res.arrayBuffer()));
@@ -141,7 +165,7 @@ for (const t of queue.tasks) {
   if (made % 10 === 0) console.log(`  … ${made} demos processed`);
 }
 
-console.log(`images: generated=${made} skipped=${skipped} provider=${UNSPLASH ? "unsplash" : PEXELS ? "pexels" : "placeholder (no API key)"}`);
+console.log(`images: generated=${made} skipped=${skipped} provider=${UNSPLASH ? "unsplash" : PEXELS ? "pexels" : "placeholder (no API key)"} api_remaining=${apiRemaining} searches=${photoCache.size}`);
 if (!UNSPLASH && !PEXELS) {
   console.log("NOTE: no UNSPLASH_ACCESS_KEY / PEXELS_API_KEY in env — themed placeholders used. Add a key and run `FORCE=1 pnpm images` for real photos.");
 }
